@@ -2,10 +2,10 @@
   "schema_version": 1,
   "title": "Agentic Dev",
   "github": {
-    "repo": "",
+    "repo": "say828/test-agentic-flow",
     "project_title": "Agentic Dev",
-    "project_url": "",
-    "issue_url": ""
+    "project_url": "https://github.com/users/say828/projects/17",
+    "issue_url": "https://github.com/say828/test-agentic-flow/issues/1"
   },
   "sdd": {
     "plan": "sdd/02_plan/01_feature/agentic-dev_todos.md",
